@@ -1,0 +1,139 @@
+/* Colores tomados del logo: vino de la cruz, naranja de la llama */
+:root {
+  --vino: #7b2b2b;
+  --vino-oscuro: #5a1d1d;
+  --naranja: #e9822f;
+  --crema: #fbf6ee;
+  --tono: #f4ebdd;
+  --texto: #2a211d;
+  --texto-suave: #5f524a;
+  --borde: #e4d6c3;
+  --radio: 12px;
+  --serif: Georgia, "Times New Roman", serif;
+  --sans: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { margin: 0; font-family: var(--sans); color: var(--texto); background: var(--crema); font-size: 1.0625rem; line-height: 1.6; }
+img { max-width: 100%; display: block; }
+a { color: var(--vino); }
+h1, h2, h3 { font-family: var(--serif); line-height: 1.2; margin: 0 0 .5em; color: var(--vino-oscuro); }
+h1 { font-size: clamp(2rem, 1.4rem + 2.6vw, 3.25rem); }
+h2 { font-size: clamp(1.6rem, 1.3rem + 1.2vw, 2.25rem); }
+h3 { font-size: 1.2rem; }
+p { margin: 0 0 1em; }
+
+.contenedor { width: min(1120px, 100% - 2.5rem); margin-inline: auto; }
+
+/* Barra superior */
+.barra { position: sticky; top: 0; z-index: 10; background: rgba(251, 246, 238, .95); backdrop-filter: blur(6px); border-bottom: 1px solid var(--borde); }
+.barra__dentro { display: flex; align-items: center; gap: 1.5rem; min-height: 68px; }
+.marca { display: flex; align-items: center; gap: .6rem; text-decoration: none; color: var(--vino-oscuro); }
+.marca img { width: 44px; height: 44px; object-fit: contain; }
+.marca span { display: flex; flex-direction: column; line-height: 1.1; font-family: var(--serif); }
+.marca strong { font-size: 1.05rem; }
+.marca small { font-size: .85rem; color: var(--texto-suave); }
+.menu { display: flex; gap: 1.25rem; margin-left: auto; }
+.menu a { text-decoration: none; color: var(--texto); font-size: .95rem; }
+.menu a:hover { color: var(--vino); }
+
+/* Botones */
+.boton { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: .7rem 1.4rem; border-radius: 999px; background: var(--vino); color: #fff; text-decoration: none; font-weight: 600; transition: background .15s ease; }
+.boton:hover { background: var(--vino-oscuro); }
+.boton:focus-visible, .menu a:focus-visible, .flotante:focus-visible { outline: 3px solid var(--naranja); outline-offset: 2px; }
+.boton--claro { background: transparent; color: var(--vino); box-shadow: inset 0 0 0 2px var(--vino); }
+.boton--claro:hover { background: var(--tono); }
+.boton--chico { min-height: 40px; padding: .45rem 1rem; font-size: .9rem; }
+.acciones { display: flex; flex-wrap: wrap; gap: .75rem; }
+
+/* Portada */
+.portada { padding: clamp(2.5rem, 6vw, 5rem) 0; }
+.portada__dentro { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+.portada__texto { font-size: 1.15rem; color: var(--texto-suave); max-width: 34rem; }
+.sobretitulo { font-size: .8rem; letter-spacing: .08em; text-transform: uppercase; font-weight: 700; color: var(--naranja); margin-bottom: .75rem; }
+.sobretitulo--alerta { color: #b4441b; }
+
+/* Espacios para fotos (boceto) */
+.foto { margin: 0; min-height: 260px; border-radius: var(--radio); border: 2px dashed #d3b998; background: repeating-linear-gradient(135deg, #f6eadb 0 14px, #f1e2cf 14px 28px); display: grid; place-items: center; text-align: center; color: var(--texto-suave); padding: 1.5rem; font-size: .95rem; }
+.foto em { font-size: .85rem; }
+.foto { position: relative; overflow: hidden; }
+.foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.foto:has(.foto__img) { border: 0; }
+/* Sin foto: se ve el logo sobre fondo suave; la foto opcional desaparece */
+.foto:has(.foto__logo) { background: #fff; border: 1px solid var(--borde); }
+.foto img.foto__logo { position: static; width: auto; height: 70%; max-height: 300px; object-fit: contain; margin: auto; }
+.foto--opcional:not(:has(.foto__img)) { display: none; }
+.urgente:not(:has(.foto__img)) { grid-template-columns: 1fr; }
+.urgente:not(:has(.foto__img)) > div { max-width: 46rem; }
+.foto--grande { min-height: 380px; }
+.foto--mapa { min-height: 300px; }
+
+/* Cifras */
+.cifras { background: var(--vino); color: #fff; padding: 2rem 0; }
+.cifras__dentro { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1.5rem; }
+.cifras strong { display: block; font-family: var(--serif); font-size: 2rem; color: #ffd9a8; line-height: 1.1; }
+.cifras span { font-size: .95rem; opacity: .92; }
+
+/* Secciones */
+.seccion { padding: clamp(3rem, 7vw, 5.5rem) 0; }
+.seccion--tono { background: var(--tono); }
+.dos-columnas { display: grid; grid-template-columns: 1.2fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+.intro { max-width: 40rem; color: var(--texto-suave); }
+
+.tarjetas-mision { display: grid; gap: 1rem; }
+.tarjetas-mision article { background: #fff; border: 1px solid var(--borde); border-left: 4px solid var(--naranja); border-radius: var(--radio); padding: 1.25rem 1.5rem; }
+.tarjetas-mision p { margin: 0; }
+
+.servicios { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.servicios article, .ayudas article { background: #fff; border-radius: var(--radio); padding: 1.5rem; border: 1px solid var(--borde); }
+.servicios p, .ayudas p { margin: 0; color: var(--texto-suave); }
+
+.urgente { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: center; }
+
+.ayudas { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+
+.datos { display: grid; grid-template-columns: max-content 1fr; gap: .6rem 1.25rem; margin: 1rem 0 0; }
+.datos dt { font-weight: 700; color: var(--vino-oscuro); }
+.datos dd { margin: 0; overflow-wrap: anywhere; }
+
+/* Pie */
+.pie { background: var(--vino-oscuro); color: #f3e6d6; padding: 2.5rem 0 5rem; text-align: center; }
+.pie__dentro { display: grid; justify-items: center; gap: .5rem; }
+.pie img { width: 64px; height: 64px; object-fit: contain; background: #fff; border-radius: 50%; padding: 4px; }
+.pie p { margin: 0; font-size: .95rem; }
+.pie__credito { opacity: .75; font-size: .85rem !important; }
+
+/* Botón flotante de WhatsApp */
+.flotante { position: fixed; right: 1rem; bottom: calc(1rem + env(safe-area-inset-bottom)); z-index: 20; background: #1f8f4e; color: #fff; text-decoration: none; font-weight: 700; padding: .8rem 1.2rem; border-radius: 999px; box-shadow: 0 6px 18px rgba(0, 0, 0, .2); }
+
+/* Celular */
+@media (max-width: 820px) {
+  .menu { display: none; }
+  .barra .boton--chico { margin-left: auto; }
+  .portada__dentro, .dos-columnas, .urgente { grid-template-columns: 1fr; }
+  .foto--grande { min-height: 240px; }
+  .cifras__dentro { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 420px) {
+  .barra .boton--chico { display: none; }
+  .datos { grid-template-columns: 1fr; gap: .1rem; }
+  .datos dd { margin-bottom: .6rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+/* Galería: oculta mientras no haya fotos */
+.galeria:not(:has(img)) { display: none; }
+.galeria__fotos { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1rem; margin-top: 1.5rem; }
+.galeria__fotos img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radio); }
+
+/* Formulario de contacto */
+.formulario { background: #fff; border: 1px solid var(--borde); border-radius: var(--radio); padding: 1.5rem; display: grid; gap: .4rem; }
+.formulario h3 { margin: 0; }
+.formulario__ayuda { color: var(--texto-suave); font-size: .95rem; margin: 0 0 .5rem; }
+.formulario label { font-weight: 600; font-size: .95rem; margin-top: .4rem; }
+.formulario label span { font-weight: 400; color: var(--texto-suave); }
+.formulario input, .formulario select, .formulario textarea { font: inherit; padding: .65rem .8rem; border: 1px solid #cdbba4; border-radius: 8px; background: #fffdf9; min-height: 44px; }
+.formulario input:focus-visible, .formulario select:focus-visible, .formulario textarea:focus-visible { outline: 3px solid var(--naranja); outline-offset: 1px; }
+.formulario .boton { margin-top: .8rem; border: 0; cursor: pointer; font: inherit; font-weight: 600; }
+.formulario__error { color: #a3361b; font-size: .95rem; margin: .3rem 0 0; }
