@@ -119,12 +119,12 @@
       <h2>Las salidas del primer domingo</h2>
       <p class="intro">Cada mes salimos con voluntarios a compartir un plato de comida caliente con personas en situación de calle.</p>
       <div class="galeria__fotos">
-        <img src="img/galeria-1.jpg" alt="Voluntarios de la fundación junto a los carros en una salida" onerror="this.remove()">
-        <img src="img/galeria-2.jpg" alt="Voluntarios con personas atendidas junto al carro de la fundación" onerror="this.remove()">
-        <img src="img/galeria-3.jpg" alt="Un voluntario entrega un plato de comida a un señor en la calle" onerror="this.remove()">
-        <img src="img/galeria-4.jpg" alt="Una voluntaria entrega comida a una señora" onerror="this.remove()">
-        <img src="img/galeria-5.jpg" alt="Voluntarios entregan comida frente a los locales del centro" onerror="this.remove()">
-        <img src="img/galeria-6.jpg" alt="Una voluntaria de la fundación conversa con un voluntario durante la salida" onerror="this.remove()">
+        <button type="button" class="galeria__boton" aria-label="Ver en grande: Voluntarios de la fundación junto a los carros en una salida"><img src="img/galeria-1.jpg" alt="Voluntarios de la fundación junto a los carros en una salida" onerror="this.parentNode.remove()"></button>
+        <button type="button" class="galeria__boton" aria-label="Ver en grande: Voluntarios con personas atendidas junto al carro de la fundación"><img src="img/galeria-2.jpg" alt="Voluntarios con personas atendidas junto al carro de la fundación" onerror="this.parentNode.remove()"></button>
+        <button type="button" class="galeria__boton" aria-label="Ver en grande: Un voluntario entrega un plato de comida a un señor en la calle"><img src="img/galeria-3.jpg" alt="Un voluntario entrega un plato de comida a un señor en la calle" onerror="this.parentNode.remove()"></button>
+        <button type="button" class="galeria__boton" aria-label="Ver en grande: Una voluntaria entrega comida a una señora"><img src="img/galeria-4.jpg" alt="Una voluntaria entrega comida a una señora" onerror="this.parentNode.remove()"></button>
+        <button type="button" class="galeria__boton" aria-label="Ver en grande: Voluntarios entregan comida frente a los locales del centro"><img src="img/galeria-5.jpg" alt="Voluntarios entregan comida frente a los locales del centro" onerror="this.parentNode.remove()"></button>
+        <button type="button" class="galeria__boton" aria-label="Ver en grande: Una voluntaria de la fundación conversa con un voluntario durante la salida"><img src="img/galeria-6.jpg" alt="Una voluntaria de la fundación conversa con un voluntario durante la salida" onerror="this.parentNode.remove()"></button>
       </div>
     </div>
   </section>
@@ -217,6 +217,15 @@
   </div>
 </footer>
 
+
+<dialog class="visor" id="visor" aria-label="Foto en grande">
+  <img id="visor-img" alt="">
+  <p class="visor__texto" id="visor-texto"></p>
+  <button type="button" class="visor__cerrar" id="visor-cerrar" aria-label="Cerrar">×</button>
+  <button type="button" class="visor__flecha visor__flecha--ant" id="visor-ant" aria-label="Foto anterior">‹</button>
+  <button type="button" class="visor__flecha visor__flecha--sig" id="visor-sig" aria-label="Foto siguiente">›</button>
+</dialog>
+
 <script>
   // Formulario de contacto sin servidor: arma el mensaje y lo abre en WhatsApp
   document.getElementById('formulario').addEventListener('submit', function (e) {
@@ -229,6 +238,22 @@
     if (this.mensaje.value.trim()) texto += ' ' + this.mensaje.value.trim();
     window.open('https://wa.me/50664118130?text=' + encodeURIComponent(texto), '_blank', 'noopener');
   });
+// Visor de fotos: abre la foto de la galería en grande (Esc o clic afuera para cerrar, flechas para cambiar)
+  (function () {
+    var visor = document.getElementById('visor'), img = document.getElementById('visor-img'), texto = document.getElementById('visor-texto');
+    var actual = 0;
+    function fotos() { return Array.prototype.slice.call(document.querySelectorAll('.galeria__boton img')); }
+    function mostrar(i) { var f = fotos(); if (!f.length) return; actual = (i + f.length) % f.length; img.src = f[actual].src; img.alt = f[actual].alt; texto.textContent = f[actual].alt + ' (' + (actual + 1) + ' de ' + f.length + ')'; }
+    document.querySelector('.galeria__fotos').addEventListener('click', function (e) {
+      var b = e.target.closest('.galeria__boton'); if (!b) return;
+      mostrar(fotos().indexOf(b.querySelector('img'))); visor.showModal();
+    });
+    document.getElementById('visor-cerrar').addEventListener('click', function () { visor.close(); });
+    document.getElementById('visor-ant').addEventListener('click', function () { mostrar(actual - 1); });
+    document.getElementById('visor-sig').addEventListener('click', function () { mostrar(actual + 1); });
+    visor.addEventListener('click', function (e) { if (e.target === visor) visor.close(); });
+    visor.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') mostrar(actual - 1); if (e.key === 'ArrowRight') mostrar(actual + 1); });
+  })();
 </script>
 
 <a class="flotante" href="https://wa.me/50664118130?text=Hola%2C%20quiero%20ayudar%20al%20Hogar%20Santa%20Luisa%20de%20Marillac" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">WhatsApp</a>
