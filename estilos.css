@@ -162,3 +162,5 @@ h3 { font-size: 1.25rem; }
 .pie a { color: #fff; font-weight: 600; text-underline-offset: 3px; }
 .sinpe { margin: 0 0 .25rem !important; font-weight: 600; color: var(--vino); }
 .sinpe a { font-size: 1.25rem; }
+.galeria__fotos { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+@media (max-width: 360px) { .galeria__fotos { grid-template-columns: 1fr; } }

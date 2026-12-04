@@ -53,7 +53,7 @@ No hace falta saber programar:
 
 1. **Cambiar un texto, el teléfono o lo urgente:** abra `index.html` con el Bloc de notas, busque el texto con Ctrl + F, cámbielo y guarde. El número de WhatsApp también aparece como `50664118130` en los enlaces; si cambia, use Reemplazar (Ctrl + H) para cambiarlo en todos lados.
 2. **Fotos:** guárdelas en `img/` con estos nombres exactos:
-   - `fachada.jpg` es la foto principal.
+   - `fachada.jpg` es la foto principal; si no existe, se muestra el logo (así está hoy).
    - `reparacion.jpg` acompaña «Lo más urgente».
    - `galeria-1.jpg` a `galeria-6.jpg` son la galería.
 
