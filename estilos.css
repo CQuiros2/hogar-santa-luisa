@@ -160,3 +160,5 @@ h3 { font-size: 1.25rem; }
 .tarjetas-mision article { border-left: 1px solid var(--borde); }
 
 .pie a { color: #fff; font-weight: 600; text-underline-offset: 3px; }
+.sinpe { margin: 0 0 .25rem !important; font-weight: 600; color: var(--vino); }
+.sinpe a { font-size: 1.25rem; }
