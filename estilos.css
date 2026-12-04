@@ -186,3 +186,19 @@ h3 { font-size: 1.25rem; }
 .visor__flecha--sig { right: 1rem; }
 @media (max-width: 600px) { .visor__flecha { top: auto; bottom: 1rem; transform: none; } .visor img { max-height: calc(100dvh - 12rem); } .visor__texto { margin-bottom: 5rem; } }
 @media (prefers-reduced-motion: reduce) { .galeria__boton img { transition: none; } }
+
+/* Ficha SINPE: el único medio de donación de dinero, por eso resalta */
+.sinpe-ficha { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 1.25rem 2rem; background: var(--vino); color: #fff; border-radius: var(--radio); padding: 1.5rem 1.75rem; margin: 1.5rem 0; scroll-margin-top: 90px; }
+.sinpe-ficha p { margin: 0; }
+.sinpe-ficha__titulo { font-weight: 600; color: #ffd9b3; }
+.sinpe-ficha__numero { font-family: var(--serif); font-size: clamp(2.25rem, 7vw, 3rem); font-weight: 700; line-height: 1.1; letter-spacing: .02em; margin: .15rem 0 .35rem !important; }
+.sinpe-ficha__nota { font-size: .875rem; color: #f3e6d6; max-width: 30rem; }
+.sinpe-ficha__acciones { display: flex; flex-wrap: wrap; gap: .75rem; align-items: center; }
+.boton--blanco { background: #fff; color: var(--vino-oscuro); border: 0; font: inherit; font-weight: 600; cursor: pointer; }
+.boton--blanco:hover { background: #f6eadb; }
+.boton--borde-blanco { background: transparent; color: #fff; box-shadow: inset 0 0 0 2px #fff; }
+.boton--borde-blanco:hover { background: rgba(255,255,255,.12); }
+.sinpe-ficha .boton:focus-visible { outline-color: #ffd9b3; }
+.sinpe-ficha__copiado { flex-basis: 100%; font-size: .875rem; color: #ffd9b3; min-height: 1.2em; }
+@media (max-width: 600px) { .sinpe-ficha { padding: 1.25rem; } .sinpe-ficha__acciones, .sinpe-ficha__acciones .boton { width: 100%; } }
+@media (min-width: 760px) { .sinpe-ficha { display: grid; grid-template-columns: 1fr auto; } .sinpe-ficha__acciones { justify-content: flex-end; max-width: 24rem; } .sinpe-ficha__copiado { text-align: right; } }

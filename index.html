@@ -148,6 +148,18 @@
       
       <h2>Toda ayuda es bienvenida</h2>
       <p class="intro">Aquí la familia es grande: vienen a comer personas de la calle y familias que necesitan ropa y otras cosas.</p>
+      <div class="sinpe-ficha" id="sinpe">
+        <div>
+          <p class="sinpe-ficha__titulo">Done por SINPE Móvil</p>
+          <p class="sinpe-ficha__numero" id="sinpe-numero">6411-8130</p>
+          <p class="sinpe-ficha__nota">Desde cualquier banco de Costa Rica. Envíenos el comprobante por WhatsApp y le damos su recibo.</p>
+        </div>
+        <div class="sinpe-ficha__acciones">
+          <button type="button" class="boton boton--blanco" id="copiar-sinpe">Copiar número</button>
+          <a class="boton boton--borde-blanco" href="https://wa.me/50664118130?text=Hola%2C%20acabo%20de%20hacer%20una%20donaci%C3%B3n%20por%20SINPE%20M%C3%B3vil%20al%20Hogar%20Santa%20Luisa%20de%20Marillac.%20Le%20env%C3%ADo%20el%20comprobante." target="_blank" rel="noopener">Enviar comprobante</a>
+          <p class="sinpe-ficha__copiado" id="sinpe-copiado" role="status"></p>
+        </div>
+      </div>
       <div class="ayudas filas">
         <article>
           <h3>Donar cosas</h3>
@@ -155,8 +167,7 @@
         </article>
         <article>
           <h3>Donar dinero</h3>
-          <div><p class="sinpe">SINPE Móvil (Costa Rica): <a href="https://wa.me/50664118130" target="_blank" rel="noopener">6411-8130</a></p>
-          <p>Si quiere su recibo, avísele a Yeltquis González por WhatsApp después de enviar la donación. El hogar entrega recibo por cada donación. Si nos escribe desde otro país, contáctenos por WhatsApp y le indicamos cómo ayudar.</p></div>
+          <p>Por SINPE Móvil al <a href="#sinpe">6411-8130</a>, como se indica arriba. El hogar entrega recibo por cada donación. Si nos escribe desde otro país, contáctenos por WhatsApp y le indicamos cómo ayudar.</p>
         </article>
         <article>
           <h3>Ser voluntario</h3>
@@ -254,6 +265,13 @@
     visor.addEventListener('click', function (e) { if (e.target === visor) visor.close(); });
     visor.addEventListener('keydown', function (e) { if (e.key === 'ArrowLeft') mostrar(actual - 1); if (e.key === 'ArrowRight') mostrar(actual + 1); });
   })();
+  // Copiar el número SINPE
+  document.getElementById('copiar-sinpe').addEventListener('click', function () {
+    var aviso = document.getElementById('sinpe-copiado'), numero = '64118130';
+    function listo() { aviso.textContent = 'Número copiado: 6411-8130'; setTimeout(function () { aviso.textContent = ''; }, 3000); }
+    if (navigator.clipboard && window.isSecureContext) { navigator.clipboard.writeText(numero).then(listo, function () { aviso.textContent = 'Número: 6411-8130'; }); }
+    else { var t = document.createElement('textarea'); t.value = numero; document.body.appendChild(t); t.select(); try { document.execCommand('copy'); listo(); } catch (e) { aviso.textContent = 'Número: 6411-8130'; } t.remove(); }
+  });
 </script>
 
 <a class="flotante" href="https://wa.me/50664118130?text=Hola%2C%20quiero%20ayudar%20al%20Hogar%20Santa%20Luisa%20de%20Marillac" target="_blank" rel="noopener" aria-label="Escribir por WhatsApp">WhatsApp</a>
