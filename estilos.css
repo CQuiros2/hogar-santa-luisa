@@ -158,3 +158,5 @@ h3 { font-size: 1.25rem; }
 @media (max-width: 600px) { .filas article { grid-template-columns: 1fr; gap: .25rem; } }
 /* Misión y visión sin borde de acento decorativo */
 .tarjetas-mision article { border-left: 1px solid var(--borde); }
+
+.pie a { color: #fff; font-weight: 600; text-underline-offset: 3px; }
