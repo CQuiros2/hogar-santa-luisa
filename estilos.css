@@ -202,3 +202,7 @@ h3 { font-size: 1.25rem; }
 .sinpe-ficha__copiado { flex-basis: 100%; font-size: .875rem; color: #ffd9b3; min-height: 1.2em; }
 @media (max-width: 600px) { .sinpe-ficha { padding: 1.25rem; } .sinpe-ficha__acciones, .sinpe-ficha__acciones .boton { width: 100%; } }
 @media (min-width: 760px) { .sinpe-ficha { display: grid; grid-template-columns: 1fr auto; } .sinpe-ficha__acciones { justify-content: flex-end; max-width: 24rem; } .sinpe-ficha__copiado { text-align: right; } }
+
+/* iPhone y otros convierten 6411-8130 en enlace de teléfono azul, que no se ve sobre el vino */
+.sinpe-ficha__numero, .sinpe-ficha__numero a, .sinpe-ficha a[x-apple-data-detectors] { color: #fff !important; -webkit-text-fill-color: #fff; text-decoration: none !important; }
+a[x-apple-data-detectors] { color: inherit !important; text-decoration: none !important; }
