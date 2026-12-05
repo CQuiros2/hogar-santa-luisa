@@ -1,6 +1,6 @@
 # Hogar Santa Luisa de Marillac
 
-**Sitio / Website:** https://cquiros2.github.io/hogar-santa-luisa/
+**Sitio / Website:** https://hogarsantaluisa.org
 
 [Español](#español) · [English](#english)
 
@@ -31,7 +31,7 @@ Los contenidos salen de las visitas al hogar, de las entrevistas con don Yeltqui
 
 ### Donación del dominio
 
-**Cristian Quirós (CQuiros2)** donó al hogar **2 años de registro del dominio `hogarsantaluisa.org`**, a nombre de la fundación. El dominio se conectará a este sitio cuando termine el registro. Mientras tanto, la dirección de GitHub sigue funcionando y después llevará al dominio nuevo.
+**Cristian Quirós (CQuiros2)** donó al hogar **2 años de registro del dominio [hogarsantaluisa.org](https://hogarsantaluisa.org)** (del 4 de diciembre de 2026 al 4 de diciembre de 2028), registrado a nombre de la fundación. La dirección anterior de GitHub (cquiros2.github.io/hogar-santa-luisa) redirige al dominio.
 
 ### Qué tiene la página
 
@@ -47,7 +47,7 @@ Los contenidos salen de las visitas al hogar, de las entrevistas con don Yeltqui
 
 ### Cómo está hecho
 
-Es un sitio estático: HTML, CSS y un poco de JavaScript. No usa frameworks, base de datos ni proceso de compilación. Se publica con **GitHub Pages**, sin costo.
+Es un sitio estático: HTML, CSS y un poco de JavaScript. No usa frameworks, base de datos ni proceso de compilación. Se publica con **GitHub Pages**, sin costo; el archivo `CNAME` conecta el dominio propio.
 
 ```
 index.html     todo el contenido de la página
@@ -108,7 +108,7 @@ Content comes from visits to the shelter, interviews and a questionnaire answere
 
 ### Domain donation
 
-**Cristian Quirós (CQuiros2)** donated **two years of registration of the domain `hogarsantaluisa.org`** to the shelter, registered in the foundation's name. The domain will point to this site once the registration is complete; the GitHub address will keep working and redirect to it.
+**Cristian Quirós (CQuiros2)** donated **two years of registration of the domain `hogarsantaluisa.org`** ([hogarsantaluisa.org](https://hogarsantaluisa.org), December 4, 2026 to December 4, 2028), registered in the foundation's name. The old GitHub address redirects to it.
 
 ### How it is built
 
