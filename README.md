@@ -86,8 +86,8 @@ Los colores salen del logo de la fundación: el **vino** de la cruz y el **naran
 | ![#f4ebdd](https://img.shields.io/badge/-%20%20%20%20%20%20-f4ebdd?style=flat-square) | Tono | `--tono` | `#f4ebdd` | Fondo de secciones alternas |
 | ![#e4d6c3](https://img.shields.io/badge/-%20%20%20%20%20%20-e4d6c3?style=flat-square) | Borde | `--borde` | `#e4d6c3` | Líneas y bordes de tarjetas |
 | ![#2a211d](https://img.shields.io/badge/-%20%20%20%20%20%20-2a211d?style=flat-square) | Texto | `--texto` | `#2a211d` | Texto principal |
-| ![#5f524a](https://img.shields.io/badge/-%20%20%20%20%20%20-5f524a?style=flat-square) | Texto suave | `--texto-suave` | `#5f524a` | Texto secundario (contraste 6.4:1) |
-| ![#ffd9b3](https://img.shields.io/badge/-%20%20%20%20%20%20-ffd9b3?style=flat-square) | Durazno | `—` | `#ffd9b3` | Texto claro sobre vino (ficha SINPE) |
+| ![#5f524a](https://img.shields.io/badge/-%20%20%20%20%20%20-5f524a?style=flat-square) | Texto suave | `--texto-suave` | `#5f524a` | Texto secundario (contraste 7:1) |
+| ![#ffd9b3](https://img.shields.io/badge/-%20%20%20%20%20%20-ffd9b3?style=flat-square) | Durazno | `—` | `#ffd9b3` | Texto claro sobre vino, ficha SINPE (contraste 7.1:1) |
 
 **Tipografía:** títulos en Georgia (serif) y texto en la fuente del sistema (`system-ui`, Segoe UI, Roboto). Bordes redondeados de 12 px.
 
@@ -163,8 +163,8 @@ Colors come from the foundation's logo: the **wine** of the cross and the **oran
 | ![#f4ebdd](https://img.shields.io/badge/-%20%20%20%20%20%20-f4ebdd?style=flat-square) | Tono | `--tono` | `#f4ebdd` | Alternate section background |
 | ![#e4d6c3](https://img.shields.io/badge/-%20%20%20%20%20%20-e4d6c3?style=flat-square) | Borde | `--borde` | `#e4d6c3` | Lines and card borders |
 | ![#2a211d](https://img.shields.io/badge/-%20%20%20%20%20%20-2a211d?style=flat-square) | Texto | `--texto` | `#2a211d` | Body text |
-| ![#5f524a](https://img.shields.io/badge/-%20%20%20%20%20%20-5f524a?style=flat-square) | Texto suave | `--texto-suave` | `#5f524a` | Secondary text (6.4:1 contrast) |
-| ![#ffd9b3](https://img.shields.io/badge/-%20%20%20%20%20%20-ffd9b3?style=flat-square) | Durazno | `—` | `#ffd9b3` | Light text on wine (SINPE card) |
+| ![#5f524a](https://img.shields.io/badge/-%20%20%20%20%20%20-5f524a?style=flat-square) | Texto suave | `--texto-suave` | `#5f524a` | Secondary text (7:1 contrast) |
+| ![#ffd9b3](https://img.shields.io/badge/-%20%20%20%20%20%20-ffd9b3?style=flat-square) | Durazno | `—` | `#ffd9b3` | Light text on wine, SINPE card (7.1:1 contrast) |
 
 **Typography:** Georgia (serif) for headings, system font (`system-ui`, Segoe UI, Roboto) for body text. 12 px rounded corners.
 
