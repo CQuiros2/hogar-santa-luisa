@@ -1,5 +1,13 @@
 # Hogar Santa Luisa de Marillac
 
+[![Hogar Santa Luisa de Marillac — La Rita de Pococí, Costa Rica](img/compartir.jpg)](https://hogarsantaluisa.org)
+
+[![Sitio](https://img.shields.io/badge/sitio-hogarsantaluisa.org-7b2b2b)](https://hogarsantaluisa.org)
+[![SINPE Móvil](https://img.shields.io/badge/SINPE_M%C3%B3vil-6411--8130-e9822f)](https://hogarsantaluisa.org/#sinpe)
+[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2B506_6411--8130-25D366?logo=whatsapp&logoColor=white)](https://wa.me/50664118130)
+[![Facebook](https://img.shields.io/badge/Facebook-Casa_Hogar-1877F2?logo=facebook&logoColor=white)](https://www.facebook.com/profile.php?id=61570569204436)
+[![GitHub Pages](https://img.shields.io/badge/GitHub_Pages-publicado-222?logo=github)](https://github.com/CQuiros2/hogar-santa-luisa/deployments)
+
 **Sitio / Website:** https://hogarsantaluisa.org
 
 [Español](#español) · [English](#english)
